@@ -1,0 +1,4 @@
+repository "Animacion simple/Animacion simple@4674051341072@cloud"
+  path "/"
+    br "/main"
+    co "/main"
